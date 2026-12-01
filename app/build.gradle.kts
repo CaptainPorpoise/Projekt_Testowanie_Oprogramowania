@@ -5,11 +5,7 @@ plugins {
 
 android {
     namespace = "com.example.projekt_testowanie_oprogramowania"
-    compileSdk {
-        version = release(36) {
-            minorApiLevel = 1
-        }
-    }
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.example.projekt_testowanie_oprogramowania"
